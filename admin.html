@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Quiz Admin</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22%3E%3Ctext y=%22.9em%22 font-size=%2290%22%3E%F0%9F%92%BB%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@500;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/admin.css">
+</head>
+<body>
+<header class="ahead">
+  <div class="ahead-in">
+    <h1>Quiz Admin</h1>
+    <span id="status" class="status">Loading…</span>
+    <div class="ahead-actions">
+      <a class="b ghost" href="./" target="_blank" rel="noopener">Open student site ↗</a>
+      <button class="b ghost" id="connectBtn">GitHub settings</button>
+      <button class="b primary" id="saveBtn" disabled>Save &amp; publish</button>
+    </div>
+  </div>
+</header>
+
+<main class="amain">
+  <section class="panel" id="connectPanel" hidden>
+    <h2>Connect to GitHub</h2>
+    <p class="help">Saving writes <code>data/quiz.json</code> in your repository. The site updates about a minute later. Your token is stored only in this browser.</p>
+    <div class="row3">
+      <label>Owner (your GitHub username)<input id="gOwner" autocomplete="off"></label>
+      <label>Repository<input id="gRepo" autocomplete="off"></label>
+      <label>Branch<input id="gBranch" value="main" autocomplete="off"></label>
+    </div>
+    <label>Access token (fine-grained, Contents: Read and write, this repo only)<input id="gToken" type="password" autocomplete="off" placeholder="github_pat_…"></label>
+    <div class="btns">
+      <button class="b primary" id="gConnect">Connect &amp; load</button>
+      <button class="b ghost" id="gForget">Forget token</button>
+    </div>
+    <p class="help" id="gMsg"></p>
+  </section>
+
+  <section class="panel">
+    <h2>Settings</h2>
+    <div class="row3">
+      <label>Site title<input id="sTitle"></label>
+      <label>Student name<input id="sName"></label>
+      <div class="checks">
+        <label class="ck"><input type="checkbox" id="sInstant"> Show right/wrong after each answer</label>
+        <label class="ck"><input type="checkbox" id="sShuffle"> Shuffle question order</label>
+      </div>
+    </div>
+  </section>
+
+  <div class="layout">
+    <aside class="panel side">
+      <div class="side-head">
+        <label class="grow">Chapter<select id="chSel"></select></label>
+      </div>
+      <div class="btns tight">
+        <button class="b small" id="chAdd">+ Chapter</button>
+        <button class="b small ghost" id="chRename">Rename</button>
+        <button class="b small ghost" id="chUp" title="Move chapter up">↑</button>
+        <button class="b small ghost" id="chDown" title="Move chapter down">↓</button>
+        <button class="b small danger" id="chDel">Delete</button>
+      </div>
+      <h3>Subsections</h3>
+      <ol id="subList" class="sublist"></ol>
+      <button class="b small" id="subAdd">+ Subsection</button>
+    </aside>
+
+    <section class="panel editor" id="editor"></section>
+  </div>
+
+  <section class="panel">
+    <h2>Backup</h2>
+    <p class="help">Download a copy of all questions, or load a file you downloaded before.</p>
+    <div class="btns">
+      <button class="b ghost" id="dlBtn">Download quiz.json</button>
+      <label class="b ghost filebtn">Load from file<input type="file" id="upFile" accept=".json,application/json"></label>
+      <button class="b ghost" id="discardBtn">Discard unsaved changes</button>
+    </div>
+  </section>
+</main>
+
+<div class="modal" id="modal" hidden>
+  <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+    <h2 id="mTitle"></h2>
+    <div id="mBody"></div>
+    <div class="btns end"><button class="b ghost" id="mCancel">Cancel</button><button class="b primary" id="mOk">OK</button></div>
+  </div>
+</div>
+<script src="js/admin.js"></script>
+</body>
+</html>

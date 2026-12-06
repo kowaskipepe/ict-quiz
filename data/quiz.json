@@ -1,0 +1,947 @@
+{
+  "settings": {
+    "siteTitle": "ICT Quiz Time",
+    "studentName": "",
+    "instantFeedback": true,
+    "shuffleQuestions": false
+  },
+  "chapters": [
+    {
+      "id": "ch1",
+      "title": "Know Your Computer",
+      "book": "Click Start 6",
+      "subsections": [
+        {
+          "id": "early-devices",
+          "title": "Early Calculating Devices",
+          "icon": "🧮",
+          "questions": [
+            {
+              "q": "What was the very first calculating machine, developed in China?",
+              "options": [
+                "Pascaline",
+                "Abacus",
+                "Napier's Bones",
+                "Calculator"
+              ],
+              "answer": 1,
+              "explain": "The abacus was the first calculating machine. It was developed in China.",
+              "hint": "You slide beads on it to count."
+            },
+            {
+              "q": "What could the abacus do?",
+              "options": [
+                "Play music",
+                "Count numbers and do simple sums like adding and subtracting",
+                "Print pictures",
+                "Send emails"
+              ],
+              "answer": 1,
+              "explain": "The abacus was used to count numbers and do simple addition and subtraction."
+            },
+            {
+              "q": "Who developed Napier's Bones?",
+              "options": [
+                "Blaise Pascal",
+                "Charles Babbage",
+                "Sir John Napier",
+                "Bill Gates"
+              ],
+              "answer": 2,
+              "explain": "Napier's Bones was developed by Sir John Napier and released in 1617."
+            },
+            {
+              "q": "Why was Napier's Bones given that name?",
+              "options": [
+                "It was shaped like a skeleton",
+                "Numbers were carved on bones or strips of wood",
+                "It was found underground",
+                "Doctors used it"
+              ],
+              "answer": 1,
+              "explain": "The numbers were carved on bones or strips of wood, so it was called Napier's Bones."
+            },
+            {
+              "q": "Who invented the Pascaline?",
+              "options": [
+                "Blaise Pascal",
+                "John Napier",
+                "Charles Babbage",
+                "Steve Jobs"
+              ],
+              "answer": 0,
+              "explain": "Blaise Pascal invented the Pascaline in 1642. It is named after him!",
+              "hint": "Look at the machine's name."
+            },
+            {
+              "q": "Which sums could the Pascaline do?",
+              "options": [
+                "Only multiplication",
+                "Only addition and subtraction",
+                "All sums including division",
+                "No sums at all"
+              ],
+              "answer": 1,
+              "explain": "The Pascaline could only add and subtract, but it still became very popular."
+            },
+            {
+              "q": "Who designed the Difference Engine in 1822?",
+              "options": [
+                "Charles Babbage",
+                "Blaise Pascal",
+                "John Napier",
+                "Alan Turing"
+              ],
+              "answer": 0,
+              "explain": "Charles Babbage designed the Difference Engine. He also designed the Analytical Engine."
+            },
+            {
+              "q": "The Analytical Engine had a part called the 'mill'. What does the mill match in a modern computer?",
+              "options": [
+                "The monitor",
+                "The keyboard",
+                "The CPU",
+                "The printer"
+              ],
+              "answer": 2,
+              "explain": "The mill was the calculating unit, just like the CPU in today's computers.",
+              "hint": "The mill did the calculating.",
+              "challenge": true
+            },
+            {
+              "q": "Which machine was the first mechanical general-purpose computer?",
+              "options": [
+                "Abacus",
+                "Pascaline",
+                "Difference Engine",
+                "Analytical Engine"
+              ],
+              "answer": 3,
+              "explain": "The Analytical Engine (1837) was the first mechanical general-purpose computer. It followed the IPO (Input-Process-Output) cycle.",
+              "challenge": true
+            },
+            {
+              "q": "Which early device could store data for a short time and also print the output?",
+              "options": [
+                "Abacus",
+                "Napier's Bones",
+                "Difference Engine",
+                "Pascaline"
+              ],
+              "answer": 2,
+              "explain": "The Difference Engine could do maths and astronomy calculations, store data temporarily and print the output.",
+              "challenge": true
+            }
+          ]
+        },
+        {
+          "id": "generations",
+          "title": "Generations of Computers",
+          "icon": "⚡",
+          "questions": [
+            {
+              "q": "What did first generation computers use?",
+              "options": [
+                "Vacuum tubes",
+                "Transistors",
+                "Microprocessors",
+                "Touchscreens"
+              ],
+              "answer": 0,
+              "explain": "First generation computers (1940–1956) used vacuum tubes. They were big, bulky and expensive."
+            },
+            {
+              "q": "Which part replaced vacuum tubes in second generation computers?",
+              "options": [
+                "Integrated circuits",
+                "Transistors",
+                "Microprocessors",
+                "Robots"
+              ],
+              "answer": 1,
+              "explain": "Transistors replaced vacuum tubes. They made computers smaller and cheaper."
+            },
+            {
+              "q": "Third generation computers used small transistors on silicon chips. What are these called?",
+              "options": [
+                "Vacuum tubes",
+                "Integrated circuits",
+                "Punched cards",
+                "Plotters"
+              ],
+              "answer": 1,
+              "explain": "Third generation computers (1964–1971) used integrated circuits."
+            },
+            {
+              "q": "What was the hallmark (special feature) of fourth generation computers?",
+              "options": [
+                "Vacuum tubes",
+                "Microprocessors",
+                "Abacus beads",
+                "Punched cards"
+              ],
+              "answer": 1,
+              "explain": "Fourth generation computers (1971–2010) were known for microprocessors."
+            },
+            {
+              "q": "Fifth generation computers are based on…",
+              "options": [
+                "Vacuum tubes",
+                "Artificial intelligence",
+                "Napier's Bones",
+                "Steam engines"
+              ],
+              "answer": 1,
+              "explain": "Fifth generation computers (2010 onwards) are based on artificial intelligence and natural language recognition."
+            },
+            {
+              "q": "Machine language is written using…",
+              "options": [
+                "English words",
+                "Pictures",
+                "Long strings of 0s and 1s",
+                "Emojis"
+              ],
+              "answer": 2,
+              "explain": "Machine language is a low-level language made of long strings of 0s and 1s."
+            },
+            {
+              "q": "Which was the first commercial computer?",
+              "options": [
+                "ENIAC",
+                "UNIVAC",
+                "Intel 4004",
+                "Abacus"
+              ],
+              "answer": 1,
+              "explain": "UNIVAC was the first commercial computer. ENIAC and UNIVAC were both first generation computers."
+            },
+            {
+              "q": "Which shows the generations in the correct order, from first to fourth?",
+              "options": [
+                "Transistor → Vacuum tube → Microprocessor → Integrated circuit",
+                "Vacuum tube → Transistor → Integrated circuit → Microprocessor",
+                "Vacuum tube → Integrated circuit → Transistor → Microprocessor",
+                "Microprocessor → Integrated circuit → Transistor → Vacuum tube"
+              ],
+              "answer": 1,
+              "explain": "1st: vacuum tubes, 2nd: transistors, 3rd: integrated circuits, 4th: microprocessors.",
+              "challenge": true
+            },
+            {
+              "q": "What was the world's first commercially available microprocessor?",
+              "options": [
+                "Intel 4004",
+                "UNIVAC",
+                "ENIAC",
+                "Pentium"
+              ],
+              "answer": 0,
+              "explain": "The Intel 4004 was the first complete CPU on one chip that people could buy.",
+              "challenge": true
+            },
+            {
+              "q": "Which of these is a high-level language?",
+              "options": [
+                "Machine language",
+                "Assembly language",
+                "Java",
+                "Binary code"
+              ],
+              "answer": 2,
+              "explain": "Java is a high-level language, like BASIC, C, C++, COBOL and Fortran. Third generation computers used high-level languages.",
+              "challenge": true
+            }
+          ]
+        },
+        {
+          "id": "classification",
+          "title": "Types of Computers",
+          "icon": "💻",
+          "questions": [
+            {
+              "q": "Computers are classified into four types by size and speed. Which one is NOT one of them?",
+              "options": [
+                "Microcomputer",
+                "Supercomputer",
+                "Megacomputer",
+                "Mainframe computer"
+              ],
+              "answer": 2,
+              "explain": "The four types are microcomputer, minicomputer, mainframe computer and supercomputer. There is no 'megacomputer'."
+            },
+            {
+              "q": "A microcomputer is another name for a…",
+              "options": [
+                "Personal computer",
+                "Supercomputer",
+                "Calculator",
+                "Robot"
+              ],
+              "answer": 0,
+              "explain": "Microcomputer was a common name for personal computers, used in homes, classrooms and banks."
+            },
+            {
+              "q": "A laptop is also called a…",
+              "options": [
+                "Desktop computer",
+                "Notebook computer",
+                "Mainframe",
+                "Terminal"
+              ],
+              "answer": 1,
+              "explain": "Laptops are portable microcomputers. They are often called notebook computers."
+            },
+            {
+              "q": "Which computer is so big that it can fill an entire room?",
+              "options": [
+                "Tablet",
+                "Laptop",
+                "Mainframe computer",
+                "Smartphone"
+              ],
+              "answer": 2,
+              "explain": "Mainframe computers are very large and are used by banks, airlines and big hospitals."
+            },
+            {
+              "q": "Which type of computer is used for weather forecasting because it is super fast?",
+              "options": [
+                "Supercomputer",
+                "Smartphone",
+                "Tablet",
+                "Desktop PC"
+              ],
+              "answer": 0,
+              "explain": "Supercomputers do very speedy calculations, so they are used for weather forecasting, animation and research."
+            },
+            {
+              "q": "A minicomputer is also called a…",
+              "options": [
+                "Midrange computer",
+                "Mini laptop",
+                "Pocket computer",
+                "Smart computer"
+              ],
+              "answer": 0,
+              "explain": "A minicomputer sits between microcomputers and mainframes, so it is called a midrange computer."
+            },
+            {
+              "q": "The pen-like pointing device used with a tablet is called a…",
+              "options": [
+                "Mouse",
+                "Stylus",
+                "Joystick",
+                "Pencil drive"
+              ],
+              "answer": 1,
+              "explain": "A stylus is a pointing device used on touchscreens."
+            },
+            {
+              "q": "What is the difference between a mainframe and a supercomputer?",
+              "options": [
+                "A supercomputer is made to do one main job very fast",
+                "A mainframe is smaller than a laptop",
+                "A supercomputer can only add numbers",
+                "There is no difference"
+              ],
+              "answer": 0,
+              "explain": "Mainframes are used for many purposes, while supercomputers are designed to serve a single purpose.",
+              "challenge": true
+            },
+            {
+              "q": "Which type of computer can be used by only ONE person at a time?",
+              "options": [
+                "Mainframe",
+                "Minicomputer",
+                "Microcomputer",
+                "Supercomputer"
+              ],
+              "answer": 2,
+              "explain": "Only one person can use a microcomputer (personal computer) at a time.",
+              "challenge": true
+            },
+            {
+              "q": "What are the terminals connected to a mainframe used for?",
+              "options": [
+                "Playing games only",
+                "Sending and receiving information from the main computer",
+                "Printing money",
+                "Charging phones"
+              ],
+              "answer": 1,
+              "explain": "Terminals look like small computers but only send and receive information from the mainframe.",
+              "challenge": true
+            }
+          ]
+        },
+        {
+          "id": "input-unit",
+          "title": "Input Unit",
+          "icon": "⌨️",
+          "questions": [
+            {
+              "q": "What are the three functional components of a computer?",
+              "options": [
+                "Input unit, CPU, Output unit",
+                "Mouse, keyboard, monitor",
+                "RAM, ROM, Hard disk",
+                "Abacus, Pascaline, Napier's Bones"
+              ],
+              "answer": 0,
+              "explain": "A computer has an input unit, a Central Processing Unit (CPU) and an output unit."
+            },
+            {
+              "q": "Which is the standard (most common) input device?",
+              "options": [
+                "Printer",
+                "Keyboard",
+                "Speaker",
+                "Monitor"
+              ],
+              "answer": 1,
+              "explain": "The keyboard is the standard input device."
+            },
+            {
+              "q": "Input and output devices attached to a computer are called…",
+              "options": [
+                "Programs",
+                "Peripherals",
+                "Generations",
+                "Terminals"
+              ],
+              "answer": 1,
+              "explain": "Devices attached to a computer for input and output are called computer peripherals."
+            },
+            {
+              "q": "In a supermarket, which device scans the black-and-white lines on a product?",
+              "options": [
+                "Bar code reader",
+                "Web camera",
+                "Joystick",
+                "Speaker"
+              ],
+              "answer": 0,
+              "explain": "A bar code reader scans the pattern of vertical bars to find the item code and price."
+            },
+            {
+              "q": "QR codes are special barcodes. What is mostly used to read them?",
+              "options": [
+                "A printer",
+                "A smartphone app",
+                "A speaker",
+                "A plotter"
+              ],
+              "answer": 1,
+              "explain": "QR codes are usually read with an app on a smartphone. They can open websites, text or emails."
+            },
+            {
+              "q": "Which device checks the answers you shade with a pencil on an exam sheet?",
+              "options": [
+                "MICR reader",
+                "OMR reader",
+                "Bar code reader",
+                "Plotter"
+              ],
+              "answer": 1,
+              "explain": "OMR (Optical Mark Recognition) readers find marks made with a pencil or pen on paper."
+            },
+            {
+              "q": "Cheque numbers are printed with a special magnetic ink. Which device reads them?",
+              "options": [
+                "OMR reader",
+                "Bar code reader",
+                "MICR reader",
+                "QR scanner"
+              ],
+              "answer": 2,
+              "explain": "MICR stands for Magnetic Ink Character Recognition. It reads and sorts cheques.",
+              "hint": "The ink is magnetic.",
+              "challenge": true
+            },
+            {
+              "q": "Which of these is NOT an input device?",
+              "options": [
+                "Joystick",
+                "Web camera",
+                "Plotter",
+                "Touchscreen"
+              ],
+              "answer": 2,
+              "explain": "A plotter is an output device. It draws graphics, charts and maps on paper.",
+              "challenge": true
+            }
+          ]
+        },
+        {
+          "id": "cpu",
+          "title": "CPU and Memory Units",
+          "icon": "🧠",
+          "questions": [
+            {
+              "q": "Which part is known as the 'brain of the computer'?",
+              "options": [
+                "Monitor",
+                "CPU",
+                "Mouse",
+                "Speaker"
+              ],
+              "answer": 1,
+              "explain": "The CPU (Central Processing Unit) is the control centre of the computer."
+            },
+            {
+              "q": "What are the three parts of the CPU?",
+              "options": [
+                "ALU, CU and MU",
+                "RAM, ROM and CD",
+                "Mouse, keyboard and monitor",
+                "Input, output and printer"
+              ],
+              "answer": 0,
+              "explain": "The CPU has the Arithmetic Logic Unit (ALU), the Control Unit (CU) and the Memory Unit (MU)."
+            },
+            {
+              "q": "Which part of the CPU does maths and makes decisions?",
+              "options": [
+                "Control Unit",
+                "Arithmetic Logic Unit",
+                "Memory Unit",
+                "Output Unit"
+              ],
+              "answer": 1,
+              "explain": "The ALU does all arithmetic (maths) and logical (decision-making) work.",
+              "hint": "Think about the words 'Arithmetic' and 'Logic'."
+            },
+            {
+              "q": "Which part of the CPU controls the flow of data and carries out program instructions?",
+              "options": [
+                "Control Unit",
+                "Arithmetic Logic Unit",
+                "Keyboard",
+                "Monitor"
+              ],
+              "answer": 0,
+              "explain": "The Control Unit (CU) guides the flow of data and carries out the instructions in a program."
+            },
+            {
+              "q": "A bit can only be…",
+              "options": [
+                "0 or 1",
+                "1 to 10",
+                "A to Z",
+                "Any number"
+              ],
+              "answer": 0,
+              "explain": "Bit means binary digit. It can only be 0 or 1."
+            },
+            {
+              "q": "How many bits make one byte?",
+              "options": [
+                "4",
+                "8",
+                "10",
+                "1024"
+              ],
+              "answer": 1,
+              "explain": "A group of 8 bits is called a byte."
+            },
+            {
+              "q": "A group of 4 bits is called a…",
+              "options": [
+                "Byte",
+                "Nibble",
+                "Kilobyte",
+                "Megabyte"
+              ],
+              "answer": 1,
+              "explain": "4 bits make a nibble. That is half a byte!"
+            },
+            {
+              "q": "1 Kilobyte (KB) is equal to…",
+              "options": [
+                "1000 bytes",
+                "1024 bytes",
+                "100 bytes",
+                "8 bytes"
+              ],
+              "answer": 1,
+              "explain": "1 KB = 1024 bytes, because 1024 is 2 to the power of 10."
+            },
+            {
+              "q": "1024 Megabytes (MB) = 1 …",
+              "options": [
+                "Kilobyte",
+                "Gigabyte",
+                "Terabyte",
+                "Byte"
+              ],
+              "answer": 1,
+              "explain": "1024 MB = 1 GB (Gigabyte).",
+              "challenge": true
+            },
+            {
+              "q": "Which of these is the BIGGEST unit?",
+              "options": [
+                "Gigabyte (GB)",
+                "Terabyte (TB)",
+                "Petabyte (PB)",
+                "Megabyte (MB)"
+              ],
+              "answer": 2,
+              "explain": "The order is MB → GB → TB → PB. A petabyte is the biggest here.",
+              "challenge": true
+            },
+            {
+              "q": "How many bits are there in 2 bytes?",
+              "options": [
+                "8",
+                "10",
+                "16",
+                "4"
+              ],
+              "answer": 2,
+              "explain": "1 byte = 8 bits, so 2 bytes = 8 + 8 = 16 bits.",
+              "challenge": true
+            }
+          ]
+        },
+        {
+          "id": "memory",
+          "title": "Primary and Secondary Memory",
+          "icon": "💾",
+          "questions": [
+            {
+              "q": "Computer memory is divided into two main types. What are they?",
+              "options": [
+                "Primary and secondary memory",
+                "Big and small memory",
+                "Old and new memory",
+                "Fast and slow memory"
+              ],
+              "answer": 0,
+              "explain": "Memory is classified as primary memory (RAM, ROM) and secondary memory (hard disk, CD, flash drive)."
+            },
+            {
+              "q": "Which memory is temporary and gets cleared when the computer is switched off?",
+              "options": [
+                "ROM",
+                "RAM",
+                "Hard disk",
+                "Flash drive"
+              ],
+              "answer": 1,
+              "explain": "RAM is volatile. Its information is cleared when the computer is turned off."
+            },
+            {
+              "q": "Which memory is permanent and keeps its information even when the computer is off?",
+              "options": [
+                "RAM",
+                "ROM",
+                "Cache",
+                "Nibble"
+              ],
+              "answer": 1,
+              "explain": "ROM (Read Only Memory) is non-volatile, so it keeps its information."
+            },
+            {
+              "q": "RAM is also called…",
+              "options": [
+                "Read only memory",
+                "Read/write memory",
+                "Auxiliary memory",
+                "Paper memory"
+              ],
+              "answer": 1,
+              "explain": "RAM is the main storage area used to run programs, and is also called read/write memory."
+            },
+            {
+              "q": "Secondary memory is also known as…",
+              "options": [
+                "Auxiliary memory",
+                "Volatile memory",
+                "Cache memory",
+                "Brain memory"
+              ],
+              "answer": 0,
+              "explain": "Secondary memory is also called auxiliary memory."
+            },
+            {
+              "q": "Which of these is an example of secondary memory?",
+              "options": [
+                "RAM",
+                "ROM",
+                "Hard disk",
+                "ALU"
+              ],
+              "answer": 2,
+              "explain": "Hard disks, CDs and flash drives are secondary storage devices."
+            },
+            {
+              "q": "The CPU cannot use secondary memory directly. What happens when it needs that data?",
+              "options": [
+                "The data is deleted",
+                "The data is moved to primary memory first",
+                "The computer switches off",
+                "The data is printed"
+              ],
+              "answer": 1,
+              "explain": "Data from secondary memory is transferred to primary memory when needed.",
+              "challenge": true
+            },
+            {
+              "q": "Which memory is used to make processing faster?",
+              "options": [
+                "Cache memory",
+                "Compact disc",
+                "Flash drive",
+                "Floppy disk"
+              ],
+              "answer": 0,
+              "explain": "Cache memory increases the capacity of primary memory and makes processing faster.",
+              "challenge": true
+            },
+            {
+              "q": "Which statement about ROM is TRUE?",
+              "options": [
+                "It can be read but not changed",
+                "It is cleared when the power goes off",
+                "It is a secondary storage device",
+                "It is also called read/write memory"
+              ],
+              "answer": 0,
+              "explain": "ROM is built-in memory that the computer can read but cannot change.",
+              "challenge": true
+            }
+          ]
+        },
+        {
+          "id": "output-unit",
+          "title": "Output Unit",
+          "icon": "🖨️",
+          "questions": [
+            {
+              "q": "Which of these is an output device?",
+              "options": [
+                "Keyboard",
+                "Monitor",
+                "Mouse",
+                "Bar code reader"
+              ],
+              "answer": 1,
+              "explain": "A monitor (Visual Display Unit) shows information on the screen."
+            },
+            {
+              "q": "What does VDU stand for?",
+              "options": [
+                "Very Digital Unit",
+                "Visual Display Unit",
+                "Video Data User",
+                "Visual Drawing Unit"
+              ],
+              "answer": 1,
+              "explain": "VDU means Visual Display Unit. It is another name for the monitor."
+            },
+            {
+              "q": "Information you see on a screen is called a…",
+              "options": [
+                "Hard copy",
+                "Soft copy",
+                "Photo copy",
+                "Paper copy"
+              ],
+              "answer": 1,
+              "explain": "Information shown on a display unit is called a soft copy."
+            },
+            {
+              "q": "Information printed on paper is called a…",
+              "options": [
+                "Soft copy",
+                "Hard copy",
+                "Screen copy",
+                "Data copy"
+              ],
+              "answer": 1,
+              "explain": "Printed information is called a hard copy."
+            },
+            {
+              "q": "Which output device gives us sound?",
+              "options": [
+                "Speakers",
+                "Printer",
+                "Monitor",
+                "Plotter"
+              ],
+              "answer": 0,
+              "explain": "Speakers produce output as audio (sound)."
+            },
+            {
+              "q": "Which device shows a presentation on a big screen in a classroom?",
+              "options": [
+                "LCD projector",
+                "Bar code reader",
+                "Joystick",
+                "OMR reader"
+              ],
+              "answer": 0,
+              "explain": "An LCD projector shows computer output on a large screen or wall."
+            },
+            {
+              "q": "What are plotters used for?",
+              "options": [
+                "Typing letters",
+                "High-quality graphics, charts and maps",
+                "Playing music",
+                "Scanning cheques"
+              ],
+              "answer": 1,
+              "explain": "Plotters make high-quality graphics, charts, diagrams and maps on paper."
+            },
+            {
+              "q": "Which plotter places the paper over a drum that rotates?",
+              "options": [
+                "Inkjet plotter",
+                "Flatbed plotter",
+                "Drum plotter",
+                "Laser plotter"
+              ],
+              "answer": 2,
+              "explain": "A drum plotter uses a roller to move the paper while the pen moves.",
+              "challenge": true
+            },
+            {
+              "q": "In which plotter is the paper kept on a fixed flat surface while the pen moves over it?",
+              "options": [
+                "Drum plotter",
+                "Flatbed plotter",
+                "Inkjet plotter",
+                "Speaker plotter"
+              ],
+              "answer": 1,
+              "explain": "In a flatbed plotter, the pen moves horizontally and vertically over paper on a flat surface.",
+              "challenge": true
+            }
+          ]
+        },
+        {
+          "id": "software",
+          "title": "Types of Software",
+          "icon": "🧩",
+          "questions": [
+            {
+              "q": "What is software?",
+              "options": [
+                "The parts you can touch",
+                "A set of programs that runs a computer",
+                "A type of cable",
+                "A computer screen"
+              ],
+              "answer": 1,
+              "explain": "Software is a set of programs that runs a computer system."
+            },
+            {
+              "q": "Which of these is an example of system software?",
+              "options": [
+                "MS Word",
+                "Operating System",
+                "MS Paint picture",
+                "A game score"
+              ],
+              "answer": 1,
+              "explain": "An Operating System (OS) is system software. Without it, a computer will not work."
+            },
+            {
+              "q": "Which of these is an operating system?",
+              "options": [
+                "Windows",
+                "MS Excel",
+                "Photoshop",
+                "GIMP"
+              ],
+              "answer": 0,
+              "explain": "Windows, DOS and UNIX are operating systems."
+            },
+            {
+              "q": "MS Word is an example of a…",
+              "options": [
+                "Spreadsheet",
+                "Word processor",
+                "Operating system",
+                "Utility"
+              ],
+              "answer": 1,
+              "explain": "MS Word is a word processor. It is application software."
+            },
+            {
+              "q": "Which application is a spreadsheet package?",
+              "options": [
+                "MS PowerPoint",
+                "MS Excel",
+                "MS Word",
+                "Windows"
+              ],
+              "answer": 1,
+              "explain": "MS Excel and Lotus 123 are spreadsheet packages."
+            },
+            {
+              "q": "Anti-virus software belongs to which group?",
+              "options": [
+                "Utility software",
+                "Operating system",
+                "Word processor",
+                "Hardware"
+              ],
+              "answer": 0,
+              "explain": "Utility software does housekeeping jobs like backups, compression and virus cleaning."
+            },
+            {
+              "q": "GIGO means 'Garbage In, Garbage Out'. What does it teach us?",
+              "options": [
+                "Computers eat garbage",
+                "Wrong input gives wrong output",
+                "Computers clean rubbish",
+                "Always delete files"
+              ],
+              "answer": 1,
+              "explain": "If you give a computer wrong input, it will give the wrong output."
+            },
+            {
+              "q": "Which translator converts the WHOLE program into machine language in one go?",
+              "options": [
+                "Interpreter",
+                "Compiler",
+                "Assembler",
+                "Printer"
+              ],
+              "answer": 1,
+              "explain": "A compiler translates the whole program at once and lists all errors with line numbers.",
+              "challenge": true
+            },
+            {
+              "q": "Which translator works line by line and stops as soon as it finds an error?",
+              "options": [
+                "Compiler",
+                "Assembler",
+                "Interpreter",
+                "Operating system"
+              ],
+              "answer": 2,
+              "explain": "An interpreter converts and runs a program line by line. BASIC uses an interpreter.",
+              "challenge": true
+            },
+            {
+              "q": "System software acts as a bridge between…",
+              "options": [
+                "Hardware and application software",
+                "The monitor and the printer",
+                "Two keyboards",
+                "The user and the internet"
+              ],
+              "answer": 0,
+              "explain": "System software connects the computer's hardware and the application software.",
+              "challenge": true
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
